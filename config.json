@@ -1,0 +1,32 @@
+{
+    "name": "Psych Engine (LuaProxy)",
+    "words": [
+        "getProperty",
+        "setProperty",
+        "makeLuaSprite",
+        "import%s*%("
+    ],
+    "files": [
+        "mods/.+%.lua"
+    ],
+    "settings": {
+        "Lua.runtime.version": "LuaJIT",
+        "Lua.runtime.plugin": "plugin.lua",
+        "Lua.workspace.library": [
+            "library"
+        ],
+        "Lua.diagnostics.globals": [
+            "game",
+            "instance",
+            "import",
+            "getVar",
+            "setVar",
+            "removeVar"
+        ],
+        "Lua.diagnostics.disable": [
+            "lowercase-global"
+        ],
+        "Lua.hint.enable": true,
+        "Lua.completion.callSnippet": "Replace"
+    }
+}

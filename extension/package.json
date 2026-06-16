@@ -1,0 +1,41 @@
+{
+    "name": "psych-luaproxy",
+    "displayName": "Psych Engine (LuaProxy)",
+    "description": "IntelliSense and type-checking for LuaProxy scripting in Psych Engine.",
+    "version": "0.1.0",
+    "publisher": "your-publisher-id",
+    "engines": {
+        "vscode": "^1.84.0"
+    },
+    "categories": [
+        "Programming Languages",
+        "Linters"
+    ],
+    "extensionDependencies": [
+        "sumneko.lua"
+    ],
+    "activationEvents": [
+        "onLanguage:lua"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "psychLuaProxy.enableForWorkspace",
+                "title": "Psych LuaProxy: Enable definitions for this workspace"
+            }
+        ]
+    },
+    "scripts": {
+        "bundle": "python bundle.py",
+        "compile": "tsc -p .",
+        "vscode:prepublish": "python bundle.py && tsc -p .",
+        "package": "vsce package"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/vscode": "^1.84.0",
+        "typescript": "^5.4.0",
+        "@vscode/vsce": "^2.24.0"
+    }
+}

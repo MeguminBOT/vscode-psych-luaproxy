@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# LuaLS / editor
+.luarc.json.bak
+log/
+.vscode/
+
+# Node (optional extension wrapper)
+extension/node_modules/
+extension/out/
+extension/*.vsix

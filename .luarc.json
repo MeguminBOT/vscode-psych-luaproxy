@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+    "//": "Self-validation config: makes THIS repo dogfood its own definitions.",
+    "runtime.version": "LuaJIT",
+    "runtime.plugin": "plugin.lua",
+    "workspace.library": [
+        "library"
+    ],
+    "workspace.ignoreDir": [
+        "extension"
+    ],
+    "diagnostics.globals": [
+        "game",
+        "instance",
+        "import",
+        "getVar",
+        "setVar",
+        "removeVar"
+    ],
+    "diagnostics.disable": [
+        "lowercase-global"
+    ],
+    "completion.callSnippet": "Replace"
+}
